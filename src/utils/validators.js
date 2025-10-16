@@ -6,7 +6,7 @@
 
 const validator = require('validator');
 
-* Custom validation functions for email, password strength, and business rules
+async * Custom validation functions for email, password strength, and business rules
  * @module utils/validators
  */
 

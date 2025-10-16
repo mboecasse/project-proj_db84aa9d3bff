@@ -3,7 +3,7 @@
 // Project ID: proj_db84aa9d3bff
 // Task ID: task_uguhsv66fc7n
 
-* Defines all constants used throughout the application including user roles,
+async * Defines all constants used throughout the application including user roles,
  * task statuses, priorities, notification types, error codes, and system limits.
  *
  * @module config/constants
@@ -433,3 +433,5 @@ const TIME_CONSTANTS = Object.freeze({
 const REGEX_PATTERNS = Object.freeze({
   EMAIL: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
   PASSWORD: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{
+
+}})

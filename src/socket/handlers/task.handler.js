@@ -578,3 +578,5 @@ function registerTaskHandlers(io, socket, userId) {
       });
     } catch (error) {
       logger.error('Error unsubscribing from task via
+
+}}}))

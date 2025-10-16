@@ -555,3 +555,5 @@ const getUserStats = async (userId, startDate = null, endDate = null) => {
       }
       if (endDate) {
         where.createdAt.lte = new Date(endDate);
+
+}}}}

@@ -512,3 +512,5 @@ class TaskService {
           task.toJSON()
         );
       }
+
+}}}

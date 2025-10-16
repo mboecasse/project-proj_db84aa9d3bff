@@ -313,7 +313,7 @@ const handleDisconnection = async (socket, userId) => {
     logger.debug('Cleaned up socket mappings', {
       userId,
       socketId: socket.id,
-      remainingSockets: userSockets.get(userId)?.size || 0
+      remainingSockets: userSockets.get(userId).size || 0
     });
 
   } catch (error) {

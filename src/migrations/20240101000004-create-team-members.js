@@ -3,7 +3,7 @@
 // Project ID: proj_db84aa9d3bff
 // Task ID: task_n97q0q0uwrgw
 
-*   - Foreign keys with CASCADE on delete
+async *   - Foreign keys with CASCADE on delete
  *   - NOT NULL constraints on required fields
  *
  * Indexes:

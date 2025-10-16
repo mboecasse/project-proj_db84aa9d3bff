@@ -3,7 +3,7 @@
 // Project ID: proj_db84aa9d3bff
 // Task ID: task_13d7xszsl44g
 
-* Provides specialized error classes for different error scenarios with proper
+async * Provides specialized error classes for different error scenarios with proper
  * HTTP status codes and structured error information for consistent error handling.
  *
  * @module utils/errors

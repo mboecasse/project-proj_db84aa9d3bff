@@ -6,7 +6,7 @@
 
 const logger = require('./logger');
 
-* Generates HTML and plain text email templates for various application events
+async * Generates HTML and plain text email templates for various application events
  */
 
 /**
