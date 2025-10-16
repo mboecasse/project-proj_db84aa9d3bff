@@ -1,0 +1,13 @@
+// File: .sequelizerc
+// Generated: 2025-10-16 14:27:20 UTC
+// Project ID: proj_db84aa9d3bff
+// Task ID: task_fwg9dmi28lgv
+
+const path = require('path');
+
+module.exports = {
+  'config': path.resolve('src', 'config', 'database.js'),
+  'models-path': path.resolve('src', 'models'),
+  'seeders-path': path.resolve('src', 'seeders'),
+  'migrations-path': path.resolve('src', 'migrations')
+};

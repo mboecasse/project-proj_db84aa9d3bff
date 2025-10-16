@@ -1,0 +1,324 @@
+jspm_packages/
+
+# Package manager files (keep lock files for consistency)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Yarn Integrity file
+.yarn-integrity
+
+# ============================================================================
+# ENVIRONMENT & SECRETS
+# ============================================================================
+
+# Environment variables (NEVER commit actual secrets)
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+.env.*.local
+
+# Configuration files with secrets
+config/secrets.json
+config/database.json
+config/redis.json
+config/production.json
+config/local.json
+secrets/
+credentials/
+
+# ============================================================================
+# LOGS & MONITORING
+# ============================================================================
+
+# Log directories
+logs/
+*.log
+
+# Application logs
+combined.log
+error.log
+access.log
+debug.log
+app.log
+application.log
+
+# WebSocket logs
+websocket.log
+ws.log
+
+# System logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# PM2 logs
+.pm2/
+pm2.log
+
+# ============================================================================
+# BUILD ARTIFACTS & COMPILED OUTPUT
+# ============================================================================
+
+# Build directories
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+
+# Coverage directories
+coverage/
+.nyc_output/
+*.lcov
+
+# Compiled JavaScript from TypeScript
+*.js.map
+*.d.ts.map
+
+# Webpack artifacts
+.webpack/
+
+# Parcel cache
+.parcel-cache/
+
+# ============================================================================
+# DATABASE FILES
+# ============================================================================
+
+# PostgreSQL
+*.sql
+*.dump
+*.backup
+*.bak
+pgdata/
+postgres-data/
+db-backups/
+
+# Database dumps
+database-dump-*.sql
+backup-*.sql
+
+# ============================================================================
+# REDIS & CACHE
+# ============================================================================
+
+# Redis persistence files
+dump.rdb
+appendonly.aof
+redis-data/
+redis-dump/
+
+# Cache directories
+.cache/
+cache/
+tmp-cache/
+
+# ============================================================================
+# UPLOADS & USER CONTENT
+# ============================================================================
+
+# User uploaded files
+uploads/
+public/uploads/
+storage/
+media/
+attachments/
+files/
+user-content/
+
+# Temporary upload directories
+tmp-uploads/
+temp-files/
+
+# ============================================================================
+# SECURITY & CERTIFICATES
+# ============================================================================
+
+# Private keys and certificates
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+*.der
+
+# SSL/TLS directories
+ssl/
+certificates/
+certs/
+
+# SSH keys
+id_rsa
+id_rsa.pub
+*.ppk
+
+# ============================================================================
+# IDE & EDITOR FILES
+# ============================================================================
+
+# JetBrains IDEs (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# OPERATING SYSTEM FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================================================
+# TEMPORARY & SESSION FILES
+# ============================================================================
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Session files
+sessions/
+.sessions/
+session-store/
+
+# Lock files (keep package-lock.json, yarn.lock, pnpm-lock.yaml)
+*.lock
+!package-lock.json
+!yarn.lock
+!pnpm-lock.yaml
+
+# ============================================================================
+# TESTING & DEVELOPMENT
+# ============================================================================
+
+# Test coverage
+coverage/
+.nyc_output/
+test-results/
+junit.xml
+
+# Benchmark results
+benchmarks/results/
+
+# Debug files
+debug/
+.debug/
+
+# ============================================================================
+# MISCELLANEOUS
+# ============================================================================
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional REPL history
+.node_repl_history
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional package manager directories
+.pnp.*
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Temporary folders
+tmp-*
+temp-*
