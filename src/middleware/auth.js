@@ -170,7 +170,7 @@ const authorize = (...allowedRoles) => {
       logger.error('Authorization middleware error', {
         error: error.message,
         stack: error.stack,
-        userId: req.user?.id,
+        userId: req.user.id,
         ip: req.ip,
         path: req.path
       });

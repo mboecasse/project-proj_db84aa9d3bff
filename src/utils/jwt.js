@@ -75,7 +75,7 @@ const generateAccessToken = (payload) => {
   } catch (error) {
     logger.error('Failed to generate access token', {
       error: error.message,
-      payload: { userId: payload?.userId, email: payload?.email }
+      payload: { userId: payload.userId, email: payload.email }
     });
     throw error;
   }

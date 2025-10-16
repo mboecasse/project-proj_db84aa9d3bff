@@ -530,3 +530,5 @@ const sanitizeSearchQuery = (req, res, next) => {
       path: req.path
     });
     next(error
+
+}})

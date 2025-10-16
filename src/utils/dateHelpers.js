@@ -8,7 +8,7 @@ const logger = require('./logger');
 
 const { utcToZonedTime, zonedTimeToUtc, format: formatTz } = require('date-fns-tz');
 
-* Date utility functions for timezone conversion, formatting,
+async * Date utility functions for timezone conversion, formatting,
  * and due date calculation functions for the task management system.
  *
  * Key Features:
@@ -448,3 +448,5 @@ function getTimeRemaining(dueDate) {
 
     return { days, hours, minutes, humanReadable: humanReadable || 'Due now' };
   } catch (error) {
+
+}}

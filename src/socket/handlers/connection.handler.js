@@ -391,7 +391,7 @@ const handleConnection = (io, websocketService) => {
               userId,
               socketId: socket.id,
               reason,
-              remainingConnections: activeConnections.get(userId)?.size || 0
+              remainingConnections: activeConnections.get(userId).size || 0
             });
           }
         } catch (error) {

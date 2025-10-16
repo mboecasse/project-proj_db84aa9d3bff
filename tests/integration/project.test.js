@@ -520,3 +520,5 @@ describe('Project Routes Integration Tests', () => {
       const response = await request(app)
         .delete('/api/projects/project1')
         .expect(400);
+
+}}})))

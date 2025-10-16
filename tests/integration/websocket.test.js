@@ -69,7 +69,7 @@ describe('WebSocket Integration Tests', () => {
 
     io.use(async (socket, next) => {
       try {
-        const token = socket.handshake.auth.token || socket.handshake.headers.authorization?.replace('Bearer ', '');
+        const token = socket.handshake.auth.token || socket.handshake.headers.authorization.replace('Bearer ', '');
 
         if (!token) {
           return next(new Error('Authentication token required'));

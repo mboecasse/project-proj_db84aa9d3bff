@@ -473,3 +473,5 @@ class RedisService {
    * @param {Object} message - Message data
    */
   async publish(channel, message
+
+})

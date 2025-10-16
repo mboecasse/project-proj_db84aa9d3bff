@@ -435,7 +435,7 @@ const handleHeartbeat = async (socket, data) => {
     logger.error('Error handling heartbeat', {
       error: error.message,
       socketId: socket.id,
-      userId: data?.userId
+      userId: data.userId
     });
   }
 };

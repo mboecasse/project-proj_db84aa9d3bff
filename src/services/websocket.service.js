@@ -500,3 +500,5 @@ class WebSocketService {
     try {
       if (this.io) {
         this.io.disconnectSockets();
+
+}}}}

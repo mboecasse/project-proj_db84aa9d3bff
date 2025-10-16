@@ -8,7 +8,7 @@ const jwt = require('jsonwebtoken');
 
 const { generateAccessToken, generateRefreshToken, verifyAccessToken, verifyRefreshToken } = require('../../../src/utils/jwt');
 
-* Unit tests for JWT utility functions
+async * Unit tests for JWT utility functions
  * Tests token generation, verification, and error handling
  */
 
@@ -420,3 +420,5 @@ describe('JWT Utility Functions', () => {
 
     it('should handle concurrent token generation', async () => {
       const promises =
+
+}}})))

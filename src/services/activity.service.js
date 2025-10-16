@@ -572,3 +572,5 @@ class ActivityService {
           {
             association: 'user',
             attributes: ['id',
+
+}}}}}]])
